@@ -1,9 +1,17 @@
 # Camerals
 这是关于相机的功能使用
 
+相关项目;
+
+鱼眼相机标定（c++版本）：[fisheye_calibration](https://github.com/WordZzzz/fisheye_calibration)
+
 ## kinect 
 
 是kinect相机的使用设置
+
+## CalibCamera
+
+C++相机标定源码，参考原文档在[here](https://github.com/SHU-FLYMAN/CalibCamera).
 
 
 
