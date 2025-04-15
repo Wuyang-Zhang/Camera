@@ -1,4 +1,4 @@
-### 2. Synthetic Aperture Radar (SAR)**
+### Synthetic Aperture Radar (SAR)
 
 #### **原理**  
 
