@@ -21,7 +21,8 @@ def read_tiff_info(file_path):
         print("压缩方式:", tif.pages[0].compression)
 
 if __name__ == '__main__':
-    file_path = r'G:\数据集集合\nirscene1\nirscene1\field\0001_nir.tiff'  
+    # file_path = r'G:\数据集集合\nirscene1\nirscene1\field\0001_nir.tiff'  
+    file_path = r'D:\CASIA\盐碱地项目\项目事项\20250224 2月汇报\slat\tif_format\Jilin_quanboduan.tif'  
     read_tiff_info(file_path)
 
 
